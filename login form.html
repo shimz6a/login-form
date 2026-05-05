@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Regestration Form</title>
+</head>
+<style>
+    body {
+        background-color: rgb(19, 69, 149);
+    }
+
+    h1 {
+        color: white;
+        text-align: center;
+        margin-top: 20px;
+    }
+
+
+    .form {
+        width: 350px;
+        margin: 50px auto;
+        padding: 20px;
+        background: black;
+        border: 2px solid rgb(41, 92, 186);
+        color: white;
+        border-radius: 12px;
+
+    }
+
+    button {
+        display: block;
+        margin: 20px auto;
+        border: solid;
+        background-color: white;
+        border-radius: 6px;
+        padding: 10px 20px;
+    }
+
+    select {
+        border-radius: 6px;
+    }
+</style>
+
+<body>
+
+    <h1>Student Registration From</h1>
+
+    <div class="form">
+        <form action="">
+
+            <label for="name">Student Name:</label>
+            <input type="text"><br><br>
+
+            <label for="email ">Email:</label>
+            <input type="Email Input"><br><br>
+
+            <label for="password">Password:</label>
+            <input type="Password"><br><br>
+
+            <label for="gender">Gender:</label>
+            <input type="radio" id="male" name="gender" value="Male">
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Female</label><br><br>
+
+
+            <label for="course">Course:</label>
+            <select>
+                <option value="calculus">calculus and Analytical Geometry</option>
+                <option value="AI">Artificial Intellegence</option>
+                <option value="Computer Networks">Computer Networks</option>
+                <option value="IS">Information Security</option>
+            </select><br>
+
+            <button>Submit</button>
+        </form>
+    </div>
+</body>
+
+</html>
